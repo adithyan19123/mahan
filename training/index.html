@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cars</title>
+    <!-- bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- tailwind -->
+     <script src="https://cdn.tailwindcss.com"></script>
+     <!-- css -->
+      <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <!-- header -->
+    <header >
+        <nav class="navbar navbar-dark bg-dark">
+            <div class="container">
+                
+             <a class="navbar-brand" href="#home">Car-World</a>
+                <ul class="hidden md:flex gap-8">
+                    <a class="navbar-brand" href="#cars">cars</a>
+                    <a class="navbar-brand" href="#book">Booking</a>
+                    <a class="navbar-brand" href="#review">Review</a>
+                    <a class="navbar-brand" href="#footer">Footer</a>
+                </ul>
+
+            </div>
+        </nav>
+    </header>
+
+    <!-- home -->
+     <section id="home" class="h-screen flex items-center justify-center bg-cover bg-center"style="background-image:url(https://wallpapercave.com/wp/wp9015587.jpg)"></section>
+
+     <!-- cars -->
+        <section id="cars" class="container py-5">
+            <h1 class="text-center">Available cars</h1>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card p-3 m-2 bg-warning hover:scale-105">
+                        <img src="https://th.bing.com/th/id/OIP.BXAzJEBqvPBTa8OMNaGuRgHaEK?w=329&h=184&c=7&r=0&o=7&pid=1.7&rm=3" alt="">
+                        <p>Porshe 911 <span>$200</span></p>
+                        <button class="btn btn-dark">Order Now</button>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card p-3 m-2 bg-warning hover:scale-105">
+                        <img src="https://th.bing.com/th/id/OIP.BXAzJEBqvPBTa8OMNaGuRgHaEK?w=329&h=184&c=7&r=0&o=7&pid=1.7&rm=3" alt="">
+                        <p>Porshe 911 <span>$200</span></p>
+                        <button class="btn btn-dark">Order Now</button>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card p-3 m-2 bg-warning hover:scale-105">
+                        <img src="https://th.bing.com/th/id/OIP.BXAzJEBqvPBTa8OMNaGuRgHaEK?w=329&h=184&c=7&r=0&o=7&pid=1.7&rm=3" alt="">
+                        <p>Porshe 911 <span>$200</span></p>
+                        <button class="btn btn-dark">Order Now</button>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card p-3 m-2 bg-warning hover:scale-105">
+                        <img src="https://th.bing.com/th/id/OIP.BXAzJEBqvPBTa8OMNaGuRgHaEK?w=329&h=184&c=7&r=0&o=7&pid=1.7&rm=3" alt="">
+                        <p>Porshe 911 <span>$200</span></p>
+                        <button class="btn btn-dark">Order Now</button>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card p-3 m-2 bg-warning hover:scale-105">
+                        <img src="https://th.bing.com/th/id/OIP.BXAzJEBqvPBTa8OMNaGuRgHaEK?w=329&h=184&c=7&r=0&o=7&pid=1.7&rm=3" alt="">
+                        <p>Porshe 911 <span>$200</span></p>
+                        <button class="btn btn-dark">Order Now</button>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card p-3 m-2 bg-warning hover:scale-105">
+                        <img src="https://th.bing.com/th/id/OIP.BXAzJEBqvPBTa8OMNaGuRgHaEK?w=329&h=184&c=7&r=0&o=7&pid=1.7&rm=3" alt="">
+                        <p>Porshe 911 <span>$200</span></p>
+                        <button class="btn btn-dark">Book</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- form -->
+         <section id="book" class="container py-5">
+            <h2 class="text-center">For Booking</h2>
+            <input class="form-control mb-2" placeholder="Name">
+            <input class="form-control mb-2" placeholder="Email">
+            <input class="form-control mb-2" type="Date">
+            <button class="btn btn-dark">Book Now</button>
+        </section>
+        <!-- review -->
+         <section id="review" class="container py-5">
+            <h3 class="text-center">Reviews</h3>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card p-3 m-2 hover:scale-105">
+                        <h3>asdfghjdfgh</h3>
+                        <p>-Nived</p>
+                    </div>
+                </div>
+                    <div class="col-md-4">
+                        <div class="card p-3 m-2 hover:scale-105">
+                            <h3>asdfghjdfgh</h3>
+                            <p>-Nived</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card p-3 m-2 hover:scale-105">
+                            <h3>asdfghjdfgh</h3>
+                            <p>-Nived</p>
+                        </div>
+                    </div>
+            </div>
+         </section>
+         <!-- footer -->
+          <section id="footer">
+            <footer class="bg-zinc text-center">
+                <h3 class="text-gray text-center">Car-World</h3>
+                <p class="text-gray text-center mt-5">car-world.the luxury experience</p>
+                <p class="text-gray text-center mt-5">@2026 car-world</p>
+            </footer>
+          </section>
+
+
+    
+</body>
+</html>
